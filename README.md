@@ -3,7 +3,7 @@
   <h1 align="center">Weddingly</h1>
   <p align="center">
     Weddingly Free – an open-source wedding invitation.<br/>
-    Made with ❤️ by <a href="https://github.com/petershaan12">Peter Shaan</a>.
+    Made with ❤️ by <a href="https://github.com/kerenkok10">Peter Shaan</a>.
   </p>
 </p>
 
@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/petershaan12/Weddingly-Free/stargazers"><img src="https://img.shields.io/github/stars/petershaan12/Weddingly-Free?style=for-the-badge&labelColor=000" alt="Stars"></a>
-  <a href="https://github.com/petershaan12/Weddingly-Free/network/members"><img src="https://img.shields.io/github/forks/petershaan12/Weddingly-Free?style=for-the-badge&labelColor=000" alt="Forks"></a>
+  <a href="https://github.com/kerenkok10/Weddingly-Free/stargazers"><img src="https://img.shields.io/github/stars/kerenkok10/Weddingly-Free?style=for-the-badge&labelColor=000" alt="Stars"></a>
+  <a href="https://github.com/kerenkok10/Weddingly-Free/network/members"><img src="https://img.shields.io/github/forks/kerenkok10/Weddingly-Free?style=for-the-badge&labelColor=000" alt="Forks"></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
         <img src="https://cdn.iconscout.com/icon/free/png-256/mongodb-5-1175140.png" height="75">
     </a>
     <a href="https://vercel.com"><img alt="Vercel logo" src="https://img.shields.io/badge/MADE%20BY%20Vercel-000000.svg?style=for-the-badge&logo=Vercel&labelColor=000"></a>
-     <a href="https://github.com/petershaan12/Weddingly-Free/blob/main/LICENSE">
+     <a href="https://github.com/kerenkok10/Weddingly-Free/blob/main/LICENSE">
         <img src="https://img.shields.io/npm/l/next.svg?style=for-the-badge&labelColor=000000" />
     </a>
 </p>
@@ -82,7 +82,7 @@ This project was inspired by the beautiful designs found on [Groove Public](http
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/petershaan12/Weddingly-Free.git
+   git clone https://github.com/kerenkok10/Weddingly-Free.git
    cd Weddingly-Free
    npm install
    ```
