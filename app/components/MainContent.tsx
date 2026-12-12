@@ -98,7 +98,7 @@ const WeddingScreen = ({ name }: WeddingScreenProps) => {
     >
       {/* Gambar sisi kiri Wide Untuk Komputer */}
       <div
-        className="md:flex justify-center hidden items-end pb-12 w-2/3 h-1/2 md:h-full"
+        className="md:flex justify-center hidden items-center w-2/3 h-1/2 md:h-full border-r border-white/10"
         style={{
           backgroundColor: "#2F3E46",
         }}
