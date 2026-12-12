@@ -100,13 +100,11 @@ const WeddingScreen = ({ name }: WeddingScreenProps) => {
       <div
         className="md:flex justify-center hidden items-end pb-12 w-2/3 h-1/2 md:h-full"
         style={{
-          backgroundImage: `url(/foto_1_samping.jpg)`, //refer to base 1st photo
-          backgroundSize: "cover",
-          backgroundPosition: "center",
+          backgroundColor: "#2F3E46",
         }}
       >
         <div
-          className={`bottom-10 left-20 font-ovo text-lg text-white tracking-[5px] uppercase`}
+          className="font-ovo text-2xl text-white tracking-[8px] uppercase text-balance text-center px-12"
         >
           {config.coupleNames}
         </div>
@@ -173,9 +171,7 @@ const WeddingScreen = ({ name }: WeddingScreenProps) => {
             <div
               className={`text-white h-screen flex pt-12 p-5 px-12 snap-start `}
               style={{
-                backgroundImage: `url(/slide_1.jpg)`,
-                backgroundSize: "cover",
-                backgroundPosition: "center",
+                backgroundColor: "#354F52",
               }}
             >
               <div
@@ -195,9 +191,7 @@ const WeddingScreen = ({ name }: WeddingScreenProps) => {
             <div
               className={`text-white h-screen flex items-end pb-16 px-12 snap-start `}
               style={{
-                backgroundImage: `url(/slide_2.jpg)`,
-                backgroundSize: "cover",
-                backgroundPosition: "center",
+                backgroundColor: "#3D3A4B",
               }}
             >
               {/* Display the content when the button is clicked */}
@@ -226,9 +220,7 @@ const WeddingScreen = ({ name }: WeddingScreenProps) => {
             <div
               className="snap-start  text-white h-screen flex items-end pb-16 px-12 "
               style={{
-                backgroundImage: `url(/slide_3.jpg)`,
-                backgroundSize: "cover",
-                backgroundPosition: "center",
+                backgroundColor: "#4A3B47",
               }}
             >
               <div
@@ -254,12 +246,7 @@ const WeddingScreen = ({ name }: WeddingScreenProps) => {
             </div>
             {/* Slide 4 */}
             <div
-              className="snap-start  text-white h-screen pt-8 flex px-12 "
-              style={{
-                backgroundImage: `url(/slide_4.jpg)`,
-                backgroundSize: "cover",
-                backgroundPosition: "center",
-              }}
+              className="snap-start  text-white h-screen pt-8 flex px-12 bg-slide"
             >
               <div>
                 <h1
@@ -325,12 +312,7 @@ const WeddingScreen = ({ name }: WeddingScreenProps) => {
             </div>
             {/* Slide 5 */}
             <div
-              className="snap-start  text-white h-screen flex flex-col items-center px-12 "
-              style={{
-                backgroundImage: `url(/slide_5.jpg)`,
-                backgroundSize: "cover",
-                backgroundPosition: "center",
-              }}
+              className="snap-start  text-white h-screen flex flex-col items-center px-12 bg-slide-alt"
             >
               <div
                 ref={slide5Ref}
@@ -388,12 +370,7 @@ const WeddingScreen = ({ name }: WeddingScreenProps) => {
             </div>
             {/* Slide 6 */}
             <div
-              className="snap-start  text-white h-screen flex flex-col items-center justify-end pb-16 px-12 "
-              style={{
-                backgroundImage: `url(/slide_6.jpg)`,
-                backgroundSize: "cover",
-                backgroundPosition: "center",
-              }}
+              className="snap-start  text-white h-screen flex flex-col items-center justify-end pb-16 px-12 bg-slide"
             >
               <div
                 ref={slide6Ref}
@@ -410,12 +387,7 @@ const WeddingScreen = ({ name }: WeddingScreenProps) => {
             {/* Slide 7 */}
             {config.livestreaming.enabled && (
               <div
-                className="snap-start  text-white h-screen flex flex-col justify-between pt-16 pb-32 px-12 "
-                style={{
-                  backgroundImage: `url(/foto_1_samping.jpg)`,
-                  backgroundSize: "cover",
-                  backgroundPosition: "center",
-                }}
+                className="snap-start  text-white h-screen flex flex-col justify-between pt-16 pb-32 px-12 bg-slide-alt"
               >
                 <h1
                   ref={slide7Ref}
@@ -454,12 +426,7 @@ const WeddingScreen = ({ name }: WeddingScreenProps) => {
             {/* SLIDE 8 */}
             {config.prewedding.enabled && (
               <div
-                className="snap-start text-white h-screen flex flex-col justify-center pt-16 pb-16 px-8 "
-                style={{
-                  backgroundImage: `url(/slide_8.jpg)`,
-                  backgroundSize: "cover",
-                  backgroundPosition: "center",
-                }}
+                className="snap-start text-white h-screen flex flex-col justify-center pt-16 pb-16 px-8 bg-slide"
               >
                 <div
                   ref={slide8Ref}
@@ -493,12 +460,7 @@ const WeddingScreen = ({ name }: WeddingScreenProps) => {
             {/* SLIDE 9 */}
             {config.rsvp.enabled && (
             <div
-              className="snap-start text-white h-screen flex flex-col justify-center pt-16 pb-16 px-8"
-              style={{
-                backgroundImage: `url(/slide_9.jpg)`,
-                backgroundSize: "cover",
-                backgroundPosition: "center",
-              }}
+              className="snap-start text-white h-screen flex flex-col justify-center pt-16 pb-16 px-8 bg-slide-alt"
             >
               <div
                 ref={slide9Ref}
@@ -518,12 +480,7 @@ const WeddingScreen = ({ name }: WeddingScreenProps) => {
 
             {/* SLIDE 10 */}
             <div
-              className="snap-start text-white h-screen flex flex-col justify-center pt-16 pb-16 px-8"
-              style={{
-                backgroundImage: `url(/slide_9.jpg)`,
-                backgroundSize: "cover",
-                backgroundPosition: "center",
-              }}
+              className="snap-start text-white h-screen flex flex-col justify-center pt-16 pb-16 px-8 bg-slide"
             >
               <div
                 ref={slide10Ref}
@@ -538,12 +495,7 @@ const WeddingScreen = ({ name }: WeddingScreenProps) => {
 
             {/* SLIDE AKHIR */}
             <div
-              className="snap-start text-white h-screen flex flex-col justify-end pt-16 pb-16 px-12 "
-              style={{
-                backgroundImage: `url(/slide_7.jpg)`,
-                backgroundSize: "cover",
-                backgroundPosition: "center",
-              }}
+              className="snap-start text-white h-screen flex flex-col justify-end pt-16 pb-16 px-12 bg-slide-alt"
             >
               <div
                 ref={endRef}

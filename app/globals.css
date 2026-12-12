@@ -62,10 +62,7 @@
 }
 
 #backgroundWedding {
-  background-size: cover;
-  background-position: center;
-  background-image: url(../public/foto_2.jpg);
-  background-repeat: no-repeat;
+  background-color: #2F3E46;
   transition: 5s;
   animation-name: animate;
   animation-direction: alternate-reverse;
@@ -74,22 +71,29 @@
   animation-duration: 10s;
   animation-fill-mode: forwards;
   animation-iteration-count: infinite;
-  background-color: #0a0a0a;
 }
 
 @keyframes animate {
- 0% {
-  background-image: url(../public/foto_2.jpg);
- }
- 45% {
-  background-image: url(../public/foto_4.jpg);
- }
+  0% {
+    background-color: #2F3E46;
+  }
+  45% {
+    background-color: #3D3A4B;
+  }
   85% {
-    background-image: url(../public/foto_1.jpg);
+    background-color: #354F52;
   }
   100% {
-    background-image: url(../public/foto_2.jpg);
+    background-color: #2F3E46;
   }
+}
+
+.bg-slide {
+  background-color: #2F4858;
+}
+
+.bg-slide-alt {
+  background-color: #3F4E4F;
 }
 
 #backgroundWedding > div {
